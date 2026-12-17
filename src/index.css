@@ -1,0 +1,32 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(var(--tw-rotate, 0deg));
+  }
+  50% {
+    transform: translateY(-6px) rotate(calc(var(--tw-rotate, 0deg) + 4deg));
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 12s ease-in-out infinite;
+}
+
+/* Custom warm scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #181412;
+}
+::-webkit-scrollbar-thumb {
+  background: #3D322A;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #57473C;
+}
