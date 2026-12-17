@@ -502,8 +502,7 @@ export default function App() {
     e.preventDefault();
     if (!manualArtist.trim() || !manualAlbum.trim()) return;
     const trackLines = manualTracks
-      .split('
-')
+      .split('\n')
       .map((l) => l.trim())
       .filter(Boolean);
     const tracks = trackLines.map((title, idx) => ({
