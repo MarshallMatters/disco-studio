@@ -788,13 +788,33 @@ export default function App() {
                 Disco Studio
               </span>
             </div>
-            <button
-              onClick={handleExportJSON}
-              className="rounded-lg border border-[#3D322A] p-2 text-[#A89A8E]"
-              title="Export JSON"
-            >
-              <Download className="h-4 w-4" />
-            </button>
+            <div className="flex items-center gap-2">
+              {isFirebaseConfigured &&
+                (user && !user.isAnonymous ? (
+                  <button
+                    onClick={() => signOut(auth)}
+                    className="rounded-lg border border-[#3D322A] px-2.5 py-1.5 text-xs text-[#A89A8E]"
+                    title="Sign Out"
+                  >
+                    <LogOut className="h-4 w-4" />
+                  </button>
+                ) : (
+                  <button
+                    onClick={() => signInWithPopup(auth, googleProvider)}
+                    className="flex items-center gap-1.5 rounded-lg bg-[#D99B26] px-2.5 py-1.5 text-xs font-semibold text-[#181412]"
+                  >
+                    <LogIn className="h-3.5 w-3.5" />
+                    Sync
+                  </button>
+                ))}
+              <button
+                onClick={handleExportJSON}
+                className="rounded-lg border border-[#3D322A] p-2 text-[#A89A8E]"
+                title="Export JSON"
+              >
+                <Download className="h-4 w-4" />
+              </button>
+            </div>
           </header>
 
           {/* Prominent Top Musical Flurry Banner */}
