@@ -657,7 +657,7 @@ export default function App() {
     <div className="relative min-h-screen bg-[#181412] text-[#F4EDE4] font-sans">
       <AmbientMusicalStaves />
 
-      <div className="relative z-10 flex min-h-screen flex-col md:flex-row">
+      <aside className="hidden md:flex md:w-72 md:flex-col md:sticky md:top-0 md:h-screen border-r border-[#3D322A] bg-[#221C18]/90 backdrop-blur-md">
         {/* Desktop Sidebar */}
         <aside className="hidden md:flex md:w-72 md:flex-col border-r border-[#3D322A] bg-[#221C18]/90 backdrop-blur-md">
           <div className="flex items-center gap-3 px-5 py-5 border-b border-[#3D322A]">
