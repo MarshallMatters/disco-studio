@@ -11,9 +11,6 @@ import {
   LogIn,
   LogOut,
   Trash2,
-  Music,
-  Sparkles,
-  BookOpen,
 } from 'lucide-react';
 import {
   BarChart,
@@ -52,7 +49,8 @@ const SAMPLE_ARTISTS = [
     name: 'The Killers',
     genre: 'Alternative Rock',
     overallScore: 9.0,
-    artistNotes: 'Quintessential mid-2000s synth-rock polish paired with sweeping Americana storytelling.',
+    artistNotes:
+      'Quintessential mid-2000s synth-rock polish paired with sweeping Americana storytelling.',
     status: 'In Progress',
     createdAt: '2026-01-01T00:00:00.000Z',
     albums: [
@@ -64,12 +62,54 @@ const SAMPLE_ARTISTS = [
         coverUrl: '',
         albumNotes: 'Tight, glossy post-punk revival debut with almost zero filler.',
         tracks: [
-          { id: 'hf-1', trackNumber: 1, title: 'Jenny Was a Friend of Mine', listened: true, score: 8.5, notes: 'Opening bassline immediately sets the tone.' },
-          { id: 'hf-2', trackNumber: 2, title: 'Mr. Brightside', listened: true, score: 10.0, notes: 'Timeless anthem.' },
-          { id: 'hf-3', trackNumber: 3, title: 'Smile Like You Mean It', listened: true, score: 9.0, notes: '' },
-          { id: 'hf-4', trackNumber: 4, title: 'Somebody Told Me', listened: true, score: 8.5, notes: '' },
-          { id: 'hf-5', trackNumber: 5, title: 'All These Things That I Have Done', listened: true, score: 9.5, notes: 'Huge outro build.' },
-          { id: 'hf-6', trackNumber: 6, title: 'Andy, You Are a Star', listened: false, score: null, notes: '' },
+          {
+            id: 'hf-1',
+            trackNumber: 1,
+            title: 'Jenny Was a Friend of Mine',
+            listened: true,
+            score: 8.5,
+            notes: 'Opening bassline immediately sets the tone.',
+          },
+          {
+            id: 'hf-2',
+            trackNumber: 2,
+            title: 'Mr. Brightside',
+            listened: true,
+            score: 10.0,
+            notes: 'Timeless anthem.',
+          },
+          {
+            id: 'hf-3',
+            trackNumber: 3,
+            title: 'Smile Like You Mean It',
+            listened: true,
+            score: 9.0,
+            notes: '',
+          },
+          {
+            id: 'hf-4',
+            trackNumber: 4,
+            title: 'Somebody Told Me',
+            listened: true,
+            score: 8.5,
+            notes: '',
+          },
+          {
+            id: 'hf-5',
+            trackNumber: 5,
+            title: 'All These Things That I Have Done',
+            listened: true,
+            score: 9.5,
+            notes: 'Huge outro build.',
+          },
+          {
+            id: 'hf-6',
+            trackNumber: 6,
+            title: 'Andy, You Are a Star',
+            listened: false,
+            score: null,
+            notes: '',
+          },
         ],
       },
       {
@@ -78,12 +118,41 @@ const SAMPLE_ARTISTS = [
         releaseYear: 2006,
         releaseDate: '2006-10-02',
         coverUrl: '',
-        albumNotes: 'Widescreen desert rock ambition—bigger guitars and heartland hooks.',
+        albumNotes:
+          'Widescreen desert rock ambition—bigger guitars and heartland hooks.',
         tracks: [
-          { id: 'st-1', trackNumber: 1, title: "Sam's Town", listened: true, score: 8.5, notes: '' },
-          { id: 'st-2', trackNumber: 2, title: 'When You Were Young', listened: true, score: 9.5, notes: 'Peak chorus energy.' },
-          { id: 'st-3', trackNumber: 3, title: 'Read My Mind', listened: false, score: null, notes: '' },
-          { id: 'st-4', trackNumber: 4, title: 'For Reasons Unknown', listened: false, score: null, notes: '' },
+          {
+            id: 'st-1',
+            trackNumber: 1,
+            title: "Sam's Town",
+            listened: true,
+            score: 8.5,
+            notes: '',
+          },
+          {
+            id: 'st-2',
+            trackNumber: 2,
+            title: 'When You Were Young',
+            listened: true,
+            score: 9.5,
+            notes: 'Peak chorus energy.',
+          },
+          {
+            id: 'st-3',
+            trackNumber: 3,
+            title: 'Read My Mind',
+            listened: false,
+            score: null,
+            notes: '',
+          },
+          {
+            id: 'st-4',
+            trackNumber: 4,
+            title: 'For Reasons Unknown',
+            listened: false,
+            score: null,
+            notes: '',
+          },
         ],
       },
     ],
@@ -98,11 +167,44 @@ function seededRandom(seed) {
 
 function DiscoStudioLogo({ className = 'w-9 h-9' }) {
   return (
-    <svg viewBox="0 0 64 64" fill="none" className={className} aria-label="Disco Studio logo">
-      <rect width="64" height="64" rx="14" fill="#181412" stroke="#3D322A" strokeWidth="2" />
-      <circle cx="32" cy="32" r="22" stroke="#D99B26" strokeWidth="2" strokeOpacity="0.9" />
-      <circle cx="32" cy="32" r="16" stroke="#F4EDE4" strokeWidth="0.9" strokeOpacity="0.25" />
-      <circle cx="32" cy="32" r="10.5" stroke="#D99B26" strokeWidth="0.9" strokeOpacity="0.45" />
+    <svg
+      viewBox="0 0 64 64"
+      fill="none"
+      className={className}
+      aria-label="Disco Studio logo"
+    >
+      <rect
+        width="64"
+        height="64"
+        rx="14"
+        fill="#181412"
+        stroke="#3D322A"
+        strokeWidth="2"
+      />
+      <circle
+        cx="32"
+        cy="32"
+        r="22"
+        stroke="#D99B26"
+        strokeWidth="2"
+        strokeOpacity="0.9"
+      />
+      <circle
+        cx="32"
+        cy="32"
+        r="16"
+        stroke="#F4EDE4"
+        strokeWidth="0.9"
+        strokeOpacity="0.25"
+      />
+      <circle
+        cx="32"
+        cy="32"
+        r="10.5"
+        stroke="#D99B26"
+        strokeWidth="0.9"
+        strokeOpacity="0.45"
+      />
       <path
         d="M36 18v19a5 5 0 1 1-2.8-4.5V21.5l11.5-2.8v5.2L36 26.2"
         stroke="#F4EDE4"
@@ -110,7 +212,10 @@ function DiscoStudioLogo({ className = 'w-9 h-9' }) {
         strokeLinecap="round"
         strokeLinejoin="round"
       />
-      <path d="M19 14l1.4 2.8 2.8 1.4-2.8 1.4L19 22.4l-1.4-2.8-2.8-1.4 2.8-1.4L19 14z" fill="#D99B26" />
+      <path
+        d="M19 14l1.4 2.8 2.8 1.4-2.8 1.4L19 22.4l-1.4-2.8-2.8-1.4 2.8-1.4L19 14z"
+        fill="#D99B26"
+      />
     </svg>
   );
 }
@@ -223,8 +328,12 @@ function AmbientMusicalStaves() {
           />
         ))}
       </svg>
-      <span className="absolute left-8 top-[24%] font-serif text-8xl text-[#F4EDE4]/[0.12]">𝄞</span>
-      <span className="absolute left-[18%] top-[68%] font-serif text-7xl text-[#F4EDE4]/[0.10]">𝄞</span>
+      <span className="absolute left-8 top-[24%] font-serif text-8xl text-[#F4EDE4]/[0.12]">
+        𝄞
+      </span>
+      <span className="absolute left-[18%] top-[68%] font-serif text-7xl text-[#F4EDE4]/[0.10]">
+        𝄞
+      </span>
       {notes.map((n) => (
         <span
           key={n.id}
@@ -273,7 +382,10 @@ export default function App() {
   const [artists, setArtists] = useState(SAMPLE_ARTISTS);
   const [selectedArtistId, setSelectedArtistId] = useState(SAMPLE_ARTISTS[0].id);
   const [activeTab, setActiveTab] = useState('library'); // 'library' | 'lookup' | 'stats'
-  const [expandedAlbums, setExpandedAlbums] = useState({ 'sample-hot-fuss': true, 'sample-sams-town': true });
+  const [expandedAlbums, setExpandedAlbums] = useState({
+    'sample-hot-fuss': true,
+    'sample-sams-town': true,
+  });
 
   // Lookup state
   const [searchQuery, setSearchQuery] = useState('');
@@ -327,7 +439,6 @@ export default function App() {
     const colRef = collection(db, 'users', user.uid, 'artists');
     const unsub = onSnapshot(colRef, async (snap) => {
       if (snap.empty) {
-        // Seed sample artist on first run
         const sample = SAMPLE_ARTISTS[0];
         await setDoc(doc(db, 'users', user.uid, 'artists', sample.id), sample);
         return;
@@ -398,7 +509,9 @@ export default function App() {
       const data = await res.json();
       setSearchResults(data.results || []);
       if ((data.results || []).length === 0) {
-        setLookupStatus('No artists found. Try another spelling or use Manual Add below.');
+        setLookupStatus(
+          'No artists found. Try another spelling or use Manual Add below.'
+        );
       }
     } catch {
       setLookupStatus(
@@ -422,7 +535,6 @@ export default function App() {
       const rawAlbums = (data.results || []).filter(
         (r) => r.collectionType === 'Album' && (r.trackCount || 0) >= 5
       );
-      // Deduplicate by lowercase title keeping highest trackCount
       const dedupMap = new Map();
       for (const alb of rawAlbums) {
         const key = (alb.collectionName || '').toLowerCase().trim();
@@ -466,7 +578,9 @@ export default function App() {
         importedAlbums.push({
           id: `alb-${alb.collectionId}`,
           title: alb.collectionName,
-          releaseYear: alb.releaseDate ? new Date(alb.releaseDate).getFullYear() : 0,
+          releaseYear: alb.releaseDate
+            ? new Date(alb.releaseDate).getFullYear()
+            : 0,
           releaseDate: alb.releaseDate || '',
           coverUrl: alb.artworkUrl100 || '',
           albumNotes: '',
@@ -600,17 +714,22 @@ export default function App() {
   const globalStats = useMemo(() => {
     const allTracks = artists.flatMap((a) =>
       (a.albums || []).flatMap((alb) =>
-        (alb.tracks || []).map((t) => ({ ...t, releaseYear: alb.releaseYear, artistName: a.name }))
+        (alb.tracks || []).map((t) => ({
+          ...t,
+          releaseYear: alb.releaseYear,
+          artistName: a.name,
+        }))
       )
     );
     const totalSongs = allTracks.length;
     const listenedSongs = allTracks.filter((t) => t.listened).length;
     const scoredTracks = allTracks.filter((t) => typeof t.score === 'number');
     const overallAvg = scoredTracks.length
-      ? (scoredTracks.reduce((s, t) => s + t.score, 0) / scoredTracks.length).toFixed(2)
+      ? (
+          scoredTracks.reduce((s, t) => s + t.score, 0) / scoredTracks.length
+        ).toFixed(2)
       : '—';
 
-    // Score distribution buckets
     const bucketMap = new Map();
     for (let s = 0; s <= 10; s += 1) {
       bucketMap.set(String(s), 0);
@@ -619,12 +738,13 @@ export default function App() {
       const b = String(Math.floor(t.score));
       bucketMap.set(b, (bucketMap.get(b) || 0) + 1);
     });
-    const distribution = Array.from(bucketMap.entries()).map(([score, count]) => ({
-      score,
-      count,
-    }));
+    const distribution = Array.from(bucketMap.entries()).map(
+      ([score, count]) => ({
+        score,
+        count,
+      })
+    );
 
-    // Average score by release year
     const yearMap = new Map();
     scoredTracks.forEach((t) => {
       if (!t.releaseYear) return;
@@ -636,10 +756,11 @@ export default function App() {
       .sort((a, b) => a[0] - b[0])
       .map(([year, scores]) => ({
         year: String(year),
-        avg: Number((scores.reduce((s, v) => s + v, 0) / scores.length).toFixed(2)),
+        avg: Number(
+          (scores.reduce((s, v) => s + v, 0) / scores.length).toFixed(2)
+        ),
       }));
 
-    // Leaderboard by artist
     const leaderboard = artists
       .map((a) => {
         const st = calcArtistStats(a);
@@ -650,16 +771,23 @@ export default function App() {
       })
       .sort((a, b) => b.avg - a.avg);
 
-    return { totalSongs, listenedSongs, overallAvg, distribution, byYear, leaderboard };
+    return {
+      totalSongs,
+      listenedSongs,
+      overallAvg,
+      distribution,
+      byYear,
+      leaderboard,
+    };
   }, [artists]);
 
   return (
     <div className="relative min-h-screen bg-[#181412] text-[#F4EDE4] font-sans">
       <AmbientMusicalStaves />
 
-      <aside className="hidden md:flex md:w-72 md:flex-col md:sticky md:top-0 md:h-screen border-r border-[#3D322A] bg-[#221C18]/90 backdrop-blur-md">
-        {/* Desktop Sidebar */}
-        <aside className="hidden md:flex md:w-72 md:flex-col border-r border-[#3D322A] bg-[#221C18]/90 backdrop-blur-md">
+      <div className="relative z-10 flex min-h-screen flex-col md:flex-row">
+        {/* Desktop Sidebar (Sticky) */}
+        <aside className="hidden md:flex md:w-72 md:flex-col md:sticky md:top-0 md:h-screen border-r border-[#3D322A] bg-[#221C18]/90 backdrop-blur-md">
           <div className="flex items-center gap-3 px-5 py-5 border-b border-[#3D322A]">
             <DiscoStudioLogo className="w-10 h-10 shrink-0" />
             <div>
@@ -704,7 +832,8 @@ export default function App() {
             </div>
             {artists.map((art) => {
               const st = calcArtistStats(art);
-              const isSelected = selectedArtist?.id === art.id && activeTab === 'library';
+              const isSelected =
+                selectedArtist?.id === art.id && activeTab === 'library';
               return (
                 <button
                   key={art.id}
@@ -840,7 +969,10 @@ export default function App() {
                         onChange={(e) =>
                           persistArtist({
                             ...selectedArtist,
-                            overallScore: e.target.value === '' ? null : Number(e.target.value),
+                            overallScore:
+                              e.target.value === ''
+                                ? null
+                                : Number(e.target.value),
                           })
                         }
                         className="rounded-lg border border-[#3D322A] bg-[#181412] px-3 py-2 font-mono text-sm text-[#D99B26] focus:border-[#D99B26] focus:outline-none"
@@ -864,7 +996,10 @@ export default function App() {
                   <textarea
                     value={selectedArtist.artistNotes || ''}
                     onChange={(e) =>
-                      persistArtist({ ...selectedArtist, artistNotes: e.target.value })
+                      persistArtist({
+                        ...selectedArtist,
+                        artistNotes: e.target.value,
+                      })
                     }
                     placeholder="Write overall impressions, era shifts, or thoughts about this artist..."
                     rows={2}
@@ -886,7 +1021,10 @@ export default function App() {
                         >
                           <button
                             onClick={() =>
-                              setExpandedAlbums((p) => ({ ...p, [alb.id]: !isOpen }))
+                              setExpandedAlbums((p) => ({
+                                ...p,
+                                [alb.id]: !isOpen,
+                              }))
                             }
                             className="flex w-full items-center justify-between gap-4 px-5 py-4 text-left hover:bg-[#2A221D]/70 transition"
                           >
@@ -923,7 +1061,9 @@ export default function App() {
                                 type="text"
                                 value={alb.albumNotes || ''}
                                 onChange={(e) =>
-                                  updateAlbum(alb.id, { albumNotes: e.target.value })
+                                  updateAlbum(alb.id, {
+                                    albumNotes: e.target.value,
+                                  })
                                 }
                                 placeholder="Album liner notes..."
                                 className="w-full rounded-lg border border-[#3D322A] bg-[#181412]/70 px-3 py-1.5 text-xs text-[#F4EDE4] placeholder:text-[#A89A8E]/50 focus:border-[#D99B26] focus:outline-none"
@@ -947,14 +1087,21 @@ export default function App() {
                                             : 'border-[#3D322A] bg-[#181412]'
                                         }`}
                                       >
-                                        {trk.listened && <Check className="h-3.5 w-3.5 stroke-[3]" />}
+                                        {trk.listened && (
+                                          <Check className="h-3.5 w-3.5 stroke-[3]" />
+                                        )}
                                       </button>
                                       <span className="font-mono text-xs text-[#A89A8E] w-6">
-                                        {String(trk.trackNumber).padStart(2, '0')}
+                                        {String(trk.trackNumber).padStart(
+                                          2,
+                                          '0'
+                                        )}
                                       </span>
                                       <span
                                         className={`truncate text-sm ${
-                                          trk.listened ? 'text-[#F4EDE4]' : 'text-[#A89A8E]'
+                                          trk.listened
+                                            ? 'text-[#F4EDE4]'
+                                            : 'text-[#A89A8E]'
                                         }`}
                                       >
                                         {trk.title}
@@ -965,7 +1112,9 @@ export default function App() {
                                         type="text"
                                         value={trk.notes || ''}
                                         onChange={(e) =>
-                                          updateTrack(alb.id, trk.id, { notes: e.target.value })
+                                          updateTrack(alb.id, trk.id, {
+                                            notes: e.target.value,
+                                          })
                                         }
                                         placeholder="Notes..."
                                         className="w-full sm:w-44 rounded border border-[#3D322A] bg-[#181412]/70 px-2 py-1 text-xs text-[#F4EDE4] placeholder:text-[#A89A8E]/50 focus:border-[#D99B26] focus:outline-none"
@@ -979,7 +1128,9 @@ export default function App() {
                                                 ? null
                                                 : Number(e.target.value),
                                             listened:
-                                              e.target.value !== '' ? true : trk.listened,
+                                              e.target.value !== ''
+                                                ? true
+                                                : trk.listened,
                                           })
                                         }
                                         className="rounded border border-[#3D322A] bg-[#181412] px-2 py-1 font-mono text-xs text-[#D99B26] focus:border-[#D99B26] focus:outline-none"
@@ -1012,7 +1163,12 @@ export default function App() {
                     On-Demand Artist Lookup
                   </h2>
                   <p className="mt-1 text-sm text-[#A89A8E]">
-                    Queries <code className="font-mono text-[#D99B26]">/.netlify/functions/lookup</code> only when you search, then saves just the artists you import.
+                    Queries{' '}
+                    <code className="font-mono text-[#D99B26]">
+                      /.netlify/functions/lookup
+                    </code>{' '}
+                    only when you search, then saves just the artists you
+                    import.
                   </p>
                   <form onSubmit={handleSearchArtists} className="mt-4 flex gap-2">
                     <input
@@ -1055,7 +1211,8 @@ export default function App() {
                     <div className="mt-5 space-y-3 border-t border-[#3D322A] pt-4">
                       <div className="flex items-center justify-between">
                         <h3 className="font-display text-lg text-[#F4EDE4]">
-                          {previewArtist?.artistName} — {previewAlbums.length} Albums Found
+                          {previewArtist?.artistName} — {previewAlbums.length}{' '}
+                          Albums Found
                         </h3>
                         <button
                           onClick={handleImportArtist}
@@ -1068,7 +1225,8 @@ export default function App() {
                       <ul className="space-y-1 text-xs text-[#A89A8E] font-mono">
                         {previewAlbums.map((alb) => (
                           <li key={alb.collectionId}>
-                            [{new Date(alb.releaseDate).getFullYear()}] {alb.collectionName} ({alb.trackCount} tracks)
+                            [{new Date(alb.releaseDate).getFullYear()}]{' '}
+                            {alb.collectionName} ({alb.trackCount} tracks)
                           </li>
                         ))}
                       </ul>
@@ -1132,25 +1290,33 @@ export default function App() {
               <div className="space-y-6">
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-3">
                   <div className="rounded-xl border border-[#3D322A] bg-[#221C18]/90 p-4">
-                    <div className="font-mono text-[10px] uppercase text-[#A89A8E]">Artists</div>
+                    <div className="font-mono text-[10px] uppercase text-[#A89A8E]">
+                      Artists
+                    </div>
                     <div className="mt-1 font-display text-2xl font-bold text-[#F4EDE4]">
                       {artists.length}
                     </div>
                   </div>
                   <div className="rounded-xl border border-[#3D322A] bg-[#221C18]/90 p-4">
-                    <div className="font-mono text-[10px] uppercase text-[#A89A8E]">Listened</div>
+                    <div className="font-mono text-[10px] uppercase text-[#A89A8E]">
+                      Listened
+                    </div>
                     <div className="mt-1 font-mono text-2xl font-bold text-[#7D8F69]">
                       {globalStats.listenedSongs}/{globalStats.totalSongs}
                     </div>
                   </div>
                   <div className="rounded-xl border border-[#3D322A] bg-[#221C18]/90 p-4">
-                    <div className="font-mono text-[10px] uppercase text-[#A89A8E]">Overall Avg</div>
+                    <div className="font-mono text-[10px] uppercase text-[#A89A8E]">
+                      Overall Avg
+                    </div>
                     <div className="mt-1 font-mono text-2xl font-bold text-[#D99B26]">
                       {globalStats.overallAvg}
                     </div>
                   </div>
                   <div className="rounded-xl border border-[#3D322A] bg-[#221C18]/90 p-4">
-                    <div className="font-mono text-[10px] uppercase text-[#A89A8E]">Top Artist</div>
+                    <div className="font-mono text-[10px] uppercase text-[#A89A8E]">
+                      Top Artist
+                    </div>
                     <div className="mt-1 truncate font-display text-lg font-bold text-[#F4EDE4]">
                       {globalStats.leaderboard[0]?.name || '—'}
                     </div>
@@ -1165,11 +1331,31 @@ export default function App() {
                     <div className="h-56">
                       <ResponsiveContainer width="100%" height="100%">
                         <BarChart data={globalStats.distribution}>
-                          <CartesianGrid strokeDasharray="3 3" stroke="#3D322A" />
-                          <XAxis dataKey="score" stroke="#A89A8E" fontSize={12} />
-                          <YAxis stroke="#A89A8E" fontSize={12} allowDecimals={false} />
-                          <Tooltip contentStyle={{ backgroundColor: '#181412', borderColor: '#3D322A' }} />
-                          <Bar dataKey="count" fill="#D99B26" radius={[4, 4, 0, 0]} />
+                          <CartesianGrid
+                            strokeDasharray="3 3"
+                            stroke="#3D322A"
+                          />
+                          <XAxis
+                            dataKey="score"
+                            stroke="#A89A8E"
+                            fontSize={12}
+                          />
+                          <YAxis
+                            stroke="#A89A8E"
+                            fontSize={12}
+                            allowDecimals={false}
+                          />
+                          <Tooltip
+                            contentStyle={{
+                              backgroundColor: '#181412',
+                              borderColor: '#3D322A',
+                            }}
+                          />
+                          <Bar
+                            dataKey="count"
+                            fill="#D99B26"
+                            radius={[4, 4, 0, 0]}
+                          />
                         </BarChart>
                       </ResponsiveContainer>
                     </div>
@@ -1182,11 +1368,33 @@ export default function App() {
                     <div className="h-56">
                       <ResponsiveContainer width="100%" height="100%">
                         <LineChart data={globalStats.byYear}>
-                          <CartesianGrid strokeDasharray="3 3" stroke="#3D322A" />
-                          <XAxis dataKey="year" stroke="#A89A8E" fontSize={12} />
-                          <YAxis domain={[0, 10]} stroke="#A89A8E" fontSize={12} />
-                          <Tooltip contentStyle={{ backgroundColor: '#181412', borderColor: '#3D322A' }} />
-                          <Line type="monotone" dataKey="avg" stroke="#C85A32" strokeWidth={2.5} dot={{ r: 4 }} />
+                          <CartesianGrid
+                            strokeDasharray="3 3"
+                            stroke="#3D322A"
+                          />
+                          <XAxis
+                            dataKey="year"
+                            stroke="#A89A8E"
+                            fontSize={12}
+                          />
+                          <YAxis
+                            domain={[0, 10]}
+                            stroke="#A89A8E"
+                            fontSize={12}
+                          />
+                          <Tooltip
+                            contentStyle={{
+                              backgroundColor: '#181412',
+                              borderColor: '#3D322A',
+                            }}
+                          />
+                          <Line
+                            type="monotone"
+                            dataKey="avg"
+                            stroke="#C85A32"
+                            strokeWidth={2.5}
+                            dot={{ r: 4 }}
+                          />
                         </LineChart>
                       </ResponsiveContainer>
                     </div>
