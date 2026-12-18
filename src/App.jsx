@@ -953,6 +953,31 @@ export default function App() {
             {/* LIBRARY VIEW */}
             {activeTab === 'library' && selectedArtist && (
               <>
+                {/* Mobile Artist Switcher */}
+                <div className="flex md:hidden gap-2 overflow-x-auto pb-1">
+                  {artists.map((art) => {
+                    const st = calcArtistStats(art);
+                    const active = selectedArtist?.id === art.id;
+                    return (
+                      <button
+                        key={art.id}
+                        onClick={() => setSelectedArtistId(art.id)}
+                        className={`shrink-0 rounded-full border px-3.5 py-1.5 text-xs font-medium transition ${
+                          active
+                            ? 'border-[#D99B26] bg-[#D99B26]/20 text-[#D99B26]'
+                            : 'border-[#3D322A] bg-[#221C18]/90 text-[#A89A8E]'
+                        }`}
+                      >
+                        {art.name}
+                        {st.avg !== null && (
+                          <span className="ml-1.5 font-mono text-[10px] opacity-80">
+                            {st.avg.toFixed(1)}
+                          </span>
+                        )}
+                      </button>
+                    );
+                  })}
+                </div>
                 <section className="rounded-xl border border-[#3D322A] bg-[#221C18]/90 p-5 shadow-xl backdrop-blur-sm">
                   <div className="flex flex-col sm:flex-row sm:items-start sm:justify-between gap-4">
                     <div>
